@@ -57,14 +57,27 @@ input,select{width:100%;padding:13px;margin:7px 0;background:#0c171f;border:2px 
   max-height:none;
   scrollbar-width:none;
 }
-.right-panel{min-width:0;display:flex;flex-direction:column;gap:10px}
+.right-panel{
+  min-width:0;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+  height:100%;
+}
 .timer{height:clamp(100px,25vw,165px);border:2px solid #294253;border-radius:13px;background:#0c151d;display:grid;place-items:center;font-size:clamp(45px,11.8vw,90px);font-weight:900;font-variant-numeric:tabular-nums;letter-spacing:-.04em}
 .metric{display:flex;flex-direction:column;align-items:center;gap:7px}
 .pill{width:100%;padding:9px 3px;text-align:center;border:2px solid #294253;border-radius:12px;background:#13222b;color:#ffca28;font-size:clamp(11px,2.8vw,19px);font-weight:850}
 .bird-input{text-align:center;font-weight:750;min-height:50px;margin:0}
 .bird-input::placeholder{text-align:center;color:#889aa7;font-weight:500}
 .stat{color:#ffca28;font-weight:900;font-size:clamp(39px,9.4vw,74px);line-height:1.13;font-variant-numeric:tabular-nums}
-.controls{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.8fr);gap:7px;min-height:clamp(175px,42vw,285px)}
+.controls{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,1.8fr);
+  gap:7px;
+  min-height:0;
+  flex:1;
+  align-items:stretch;
+}
 .controls-left{display:grid;grid-template-rows:1fr 1fr;gap:7px;min-width:0}
 .control{border:2px solid #294253;border-radius:12px;color:white;font-weight:900;font-size:clamp(11px,2.8vw,20px);padding:5px;min-width:0}
 .play{background:#118b5d}
